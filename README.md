@@ -2,8 +2,8 @@
 
 ## Student Details
 
-- Name: Alicia Theresa Pereira
-- Register Number: 2462028
+- Name: Stacy Anna Dsouza
+- Register Number: 2462156
 - Course: Advanced JavaScript Backend Frameworks (BTOE561T5P)
 - CIA: 2
 - Theory Set: A
